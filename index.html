@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لتسجيل في الدورة</title>
+</head>
+<body>
+  
+    <h1>دورة تعلم تطوير الويب للمبتدئين</h1>
+    <img src="jjjjj.jfif" alt="صورة تعريفية للدورة" width="300">
+    <p>تعلم بناء المواقع &nbsp;&nbsp;&nbsp; من الصفر</p>
+
+    <video src="mov_bbb.mp4" controls width="400" poster="jjjjj.jfif">
+        متصفحك لا يدعم تشغيل الفيديو
+    </video>
+    <br><br>
+
+    <form action="index2.html" method="get">
+      <label>الاسم الكامل:</label>
+      <input type="text" name="fullname" placeholder="ادخل اسمك الكامل" required><br><br>
+
+      <label>البريد الإلكتروني:</label>
+      <input type="email" name="email" placeholder="example@mail.com" required><br><br>
+
+      <label>تاريخ الميلاد:</label>
+      <input type="number" name="day" placeholder="اليوم" min="1" max="31" required>
+      <input type="number" name="month" placeholder="الشهر" min="1" max="12" required>
+      <input type="number" name="year" placeholder="السنة" min="1950" max="2026" required><br><br>
+
+      <label>مستوى الخبرة:</label>
+      <div>
+        <input type="radio" id="beginner" name="experience" value="beginner" required>
+        <label for="beginner">مبتدئ</label>
+      </div>
+      <div>
+        <input type="radio" id="intermediate" name="experience" value="intermediate">
+        <label for="intermediate">متوسط</label>
+      </div>
+      <br>
+
+      <input type="submit" value="سجل الآن">
+    </form>
+
+
+</body>
+</html>

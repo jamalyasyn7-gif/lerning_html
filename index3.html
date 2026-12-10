@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وكالة جمال للاسفار</title>
+</head>
+<body>
+   <h1>وكالة جمال للاسفار</h1>
+ <img src="de884b0e-97bd-4305-8c7a-57941fd9578f.webp" alt="صورة للسفر" width="350">
+  <h3>جدول الرحلات المتاحة</h3>
+ <table border="2">
+  <tr>
+    <th>الوجهة</th>
+    <th>المدة</th>
+    <th>الثمن</th>
+  </tr>
+  <tr>
+    <td>الرباط</td>
+    <td>3h</td>
+    <td>300dh</td>
+    
+  </tr>
+  <tr>
+   <td>اكادير</td>
+   <td>4h</td>
+   <td>400dh</td>
+  </tr>
+  <tr>
+    <td>الداخلة</td>
+    <td>8h</td>
+    <td>700dh</td>
+  </tr>
+ </table>
+ <h3>اسثمارة الحجز</h3>
+  <form action="welcom.html">
+   <label for=""><b>اسم المسافر</b></label><br>
+   <input type="text" placeholder="اسم الكامل" required name="name"><br><br>
+   <label>اختر الوجهة:</label><br>
+   <select name="الوجهة" required>
+    <option value="agadir">اكادير</option>
+    <option value="dakhla">الداخلة</option>
+    <option value="rabat">الرباط</option>
+  </select><br><br>
+   <label ><b>عدد المسافرين </b></label><br>
+   <input type="number" name="passengers" required max="10" min="1"><br><br>
+  <label for=""><b>درجة السفر</b></label><br>
+  <input type="radio" name="type" required value="economie">الدرجة الاقتصادية
+  <input type="radio" name="type" required value="busnice">درجة رجال الاعمال
+  <br><br>
+  <label for=""><mark>ملاحضات اضافية</mark></label><br>
+  <textarea name="note" placeholder="hello"></textarea><br><br>
+  <input type="submit" value="احجز الان">
+  </form>
+</body>
+</html>
